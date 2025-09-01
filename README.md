@@ -33,7 +33,7 @@ A mobile application that scans **QR codes** and **barcodes**, recognizes their 
 ### **Installation & Usage**
 1. Clone the repository:
 
-   `git clone https://github.com/your-repo-name.git`
+   ` git clone https://github.com/grey-ym/QR-code-scanner.git `
 
 2. Open the project in your preferred IDE.
 3. Build and run on your device/emulator.
